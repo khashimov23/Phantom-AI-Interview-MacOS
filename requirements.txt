@@ -1,0 +1,11 @@
+numpy==2.2.3
+ollama==0.4.7
+sounddevice==0.5.1
+vosk==0.3.44
+keyboard==0.13.5
+pyttsx3==2.98
+PyAutoGUI==0.9.54
+easyocr==1.7.2
+pyperclip>=1.8.2
+pynput>=1.7.6
+requests>=2.31.0

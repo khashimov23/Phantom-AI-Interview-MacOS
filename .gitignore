@@ -1,0 +1,77 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+*.manifest
+*.spec
+dist/
+build/
+.eggs/
+.python-version
+venv/
+ENV/
+env/
+.venv/
+
+# ------------------------
+# Logs & temp
+# ------------------------
+*.log
+*.out
+*.err
+*.tmp
+*.swp
+*.swo
+*.DS_Store
+
+# ------------------------
+# IDE / Editor
+# ------------------------
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# ------------------------
+# macOS system files
+# ------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ------------------------
+# Project specific
+# ------------------------
+# Audio & output files
+temp_audio.wav
+*.wav.txt
+
+# Vosk model (keep out of git, too large)
+vosk-model-*/
+
+# Whisper build binaries and models
+whisper.cpp/
+whisper-bin-darwin/
+whisper-bin-x64/
+models/
+*.bin
+
+# Config (if user-specific)
+config/config.ini
+
+# ------------------------
+# Packaging
+# ------------------------
+*.app
+*.dmg
+*.pkg
+*.deb
+*.tar.gz
+*.zip
